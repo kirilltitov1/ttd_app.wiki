@@ -8,6 +8,6 @@
 
 ### [Анализ рисков](https://github.com/kirilltitov1/ttd_app/wiki/Анализ-рисков)
 
-### [Swagger]()
+### [Swagger](https://app.swaggerhub.com/apis/kirilltitov1/ttd_server/1.0.1)
 
 
